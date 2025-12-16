@@ -1,0 +1,8 @@
+Roles: Enfermería: Maruja contraseña: 123
+Topografía: Eloy contraseña: 123
+Informática: Nilthon contraseña: 123
+Administrador: Luz contraseña: 123
+Director: Carlos contraseña 123
+JUA: Ostos contraseña: 123
+Mesa de Partes: Irma contraseña 123
+Secretaria: Molina contraseña: 123
